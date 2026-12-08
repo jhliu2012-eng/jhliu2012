@@ -12,7 +12,7 @@
   "tag_count": 18,
   "part_count": 388,
   "ei_count": 231,
-  "rulesVersion": "1.4",
+  "rulesVersion": "1.5",
   "rulesBuilt": "2026-12-07"
  },
  "tags": [
@@ -2285,7 +2285,7 @@
   }
  },
  "checksMeta": {
-  "version": "1.4",
+  "version": "1.5",
   "built": "2026-12-07",
   "aircraft": "A32",
   "source": "半年MCO数据.xlsx",
@@ -4204,6 +4204,19 @@
     "ata": "73",
     "item": "高压燃油活门（HP FUEL VALVE）",
     "pattern": "HP\\s*FUEL\\s*VALVE|高压燃油活门"
+   }
+  ],
+  "contextExclusions": [
+   {
+    "id": "PORTABLE_BORESCOPE_ATA25",
+    "ata": [
+     "25"
+    ],
+    "keywords": [
+     "便携式孔探仪"
+    ],
+    "label": "ATA25 客舱便携式孔探",
+    "message": "ATA25 章节使用便携式孔探仪属于客舱检查，不属于发动机防空停"
    }
   ]
  }
